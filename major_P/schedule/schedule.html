@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helper Hive - Tasker Schedule</title>
+    <link rel="stylesheet" href="schedule.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <h1>HELPERHIVE</h1>
+            <div class="nav">
+                <a href="../services-main/services.html">Services</a>
+                <form class="search-form" action="#" method="get">
+                    <input type="text" placeholder="Search services..." class="search-input">
+                    <button type="submit" class="search-btn">Search</button>
+                </form> 
+                <a href="#">HELP</a>
+                <a href="../login_page/login.html">SIGN IN</a>
+            </div>
+        </div>
+    </header>
+
+    <h1 class="title">Tasker Schedule</h1>
+    <div class="task-images">
+        <img src="../images/art.png" alt="Tasker" align="right">
+    </div>
+    <div class="container">
+
+        <div class="date-section">
+            <h2 class="section-title">DATE</h2>
+
+            <button class="option-btn" data-value="today">Today</button>
+            <button class="option-btn" data-value="yesterday">Yesterday</button>
+
+            <!-- Wrap the button and date input in the same container -->
+            <div class="option-container">
+                <button class="option-btn" data-value="within5days">Within 5 Days</button>
+                <div class="date-wrapper">
+                    <input type="date" id="date-picker1" class="choose-date">
+                    <span class="placeholder-text" id="placeholder1">CHOOSE DATE</span>
+                </div>
+            </div>
+
+            <div class="option-container">
+                <button class="option-btn" data-value="calendar">Calendar</button>
+                <div class="date-wrapper">
+                    <input type="date" id="date-picker2" class="choose-date">
+                    <span class="placeholder-text" id="placeholder2">CHOOSE DATE</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container-time">
+        <div class="time-section">
+            <h2 class="section-title">TIME</h2>
+            
+            <button class="option-btn" data-value="morning">Morning (9AM - 12PM)</button>
+            <button class="option-btn" data-value="afternoon">Afternoon (12PM - 5PM)</button>
+            <button class="option-btn" data-value="evening">Evening (5PM - 8PM)</button>
+            
+        </div>
+
+        <p>--------------------------OR------------------------------------</p>
+
+        <div class="taker-schedule">
+            <select name="taker-schedule" id="schedule">
+                <option value="select" align="center" disabled selected>Specific Schedule</option>
+                <option value="09:00 ">09:00 AM</option>
+                <option value="10:00 ">10:00 AM</option>
+                <option value="11:00 ">11:00 AM</option>
+                <option value="12:00 ">12:00 PM</option>
+                <option value="01:00 ">01:00 PM</option>
+                <option value="02:00 ">02:00 PM</option>
+                <option value="03:00 ">03:00 PM</option>
+                <option value="04:00 ">04:00 PM</option>
+                <option value="05:00 ">05:00 PM</option>
+                <option value="06:00 ">06:00 PM</option>
+                <option value="09:00 ">07:00 PM</option>
+                <option value="08:00 ">08:00 PM</option>
+            </select>
+        </div>
+    </div>
+    <button class="continue-btn">Continue</button>
+
+    <script src="schedule.js"></script>
+</body>
+</html>

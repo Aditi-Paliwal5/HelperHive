@@ -1,0 +1,219 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F5E7CE;
+    color: #4E342E;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+header {
+    background-color: #8c5320;
+    padding: 10px 0;
+    color: white;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    background-color: #8c5320;
+    height: 60px;
+}
+
+.header-container h1 {
+    font-size: 28px;
+}
+
+.nav {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 16px;
+    background-color: #a86b3b;
+    border-radius: 5px;
+    margin-right: 8px;
+}
+
+
+/* Search form styling */
+ .search-form {
+    display: flex;
+    align-items: center;
+    margin: 0 20px; /* Adjust spacing between HELP and SIGN IN */
+}
+
+.search-input {
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    outline: none;
+    width: 200px;
+    transition: width 0.3s ease; 
+}
+
+.search-input:focus {
+    width: 250px;
+    border-color: #8c5320; 
+}
+
+.search-btn {
+    background-color: #8c5320; 
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+    margin-left: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease; 
+}
+
+.search-btn:hover {
+    background-color: #a86b3b; 
+} 
+
+.title {
+    text-align: center;
+    font-size: 24px;
+    margin-top: 100px;
+}
+
+.task-images img {
+    width: 45%; 
+    float: right; 
+    margin: 10px 10px 10px 20px; 
+    border-radius: 10px; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); 
+    transition: transform 0.3s ease, box-shadow 0.3s ease; 
+}
+
+.task-images img:hover {
+    transform: scale(.90); /* Slight zoom effect on hover */
+}
+
+.container {
+    background-color: #fff8dc;
+    padding: 20px;
+    margin-top: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 50%;
+    border-radius: 10px;
+}
+
+.section-title {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.date-section, .time-section {
+    margin-bottom: 20px;
+}
+
+.option-btn {
+    background-color: #E0C097;
+    border: 1px solid #B68D63;
+    border-radius: 20px;
+    padding: 10px 20px;
+    cursor: pointer;
+    display: block;
+    margin-bottom: 10px;
+    width: 40%;
+    text-align: left;
+    color: #4a2f1a;
+    font-size: 16px;
+}
+
+.option-btn.selected {
+    background-color: #B68D63;
+    color: #fff;
+}
+
+/* Container for button + date input to stack them vertically */
+.option-container {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: row; /* Stack the button and date picker vertically */
+    align-items: flex-start;
+}
+
+.date-wrapper {
+    position: relative;
+    margin-left: 10px; /* Adds spacing between the button and the date picker */
+    display: inline-block;
+}
+
+.choose-date {
+    background-color: #E0C097;
+    border: 1px solid #B68D63;
+    border-radius: 20px;
+    padding: 10px;
+    width: 150px;
+}
+
+.placeholder-text {
+    position: absolute;
+    top: 50%;
+    left: 12px;
+    transform: translateY(-50%);
+    pointer-events: none;
+    color: #B68D63;
+    transition: all 0.3s ease;
+}
+
+.choose-date:focus + .placeholder-text,
+.choose-date:not(:placeholder-shown) + .placeholder-text {
+    opacity: 0;
+    visibility: hidden;
+}
+
+.container-time {
+    background-color: #fff8dc;
+    padding: 20px;
+    margin-top: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 50%;
+    border-radius: 10px;
+}
+
+
+.continue-btn {
+    margin: 20px 0 30px 60px;
+    width: 40%;
+    padding: 10px;
+    background-color: #B68D63;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.continue-btn:hover {
+    background-color: #9B6F49;
+}
+
+.taker-schedule select{
+    background-color: #E0C097;
+    border: 1px solid #B68D63;
+    border-radius: 20px;
+    padding: 10px 20px;
+    cursor: pointer;
+    display: block;
+    margin-bottom: 10px;
+    width: 40%;
+    text-align: left;
+    color: #4a2f1a;
+    font-size: 16px;
+}

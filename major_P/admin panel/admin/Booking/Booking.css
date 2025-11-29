@@ -1,0 +1,408 @@
+:root {
+    --bg-color: #FFF8DC;    /* Light beige background */
+    --text-color: #5C4033;  /* Brown text */
+    --card-color: #D2B48C;  /* Tan/beige for cards */
+}
+
+/* Table specific styles */
+.table-container {
+    background: var(--card-color);
+    border-radius: 15px;
+    padding: 24px;
+    margin: 24px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    
+    /* Adjust based on your layout */
+}
+
+.table-wrapper {
+  
+    width: 100%;
+    overflow-x: auto;
+    /* Customize the table scrollbar */
+    &::-webkit-scrollbar {
+        height: 8px;
+    }
+
+    &::-webkit-scrollbar-track {
+        background: var(--bg-color);
+        border-radius: 4px;
+    }
+
+    &::-webkit-scrollbar-thumb {
+        background: var(--text-color);
+        border-radius: 4px;
+    }
+}
+
+/* Scrollbar styles */
+.table-wrapper::-webkit-scrollbar {
+    height: 8px;
+}
+
+.table-wrapper::-webkit-scrollbar-track {
+    margin-top: 12px;
+    background: var(--bg-color);
+   
+    border-radius: 4px;
+}
+
+.table-wrapper::-webkit-scrollbar-thumb {
+    background: var(--text-color);
+    border-radius: 4px;
+}
+
+.table-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+    padding: 0 12px;
+}
+
+.table-title {
+    font-size: 28px;
+    font-weight: 600;
+    color: var(--text-color);
+}
+
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    min-width: 1000px;
+}
+
+table th, table td {
+    padding: 12px 16px;
+    text-align: left;
+    vertical-align: middle;
+}
+
+/* Column specific widths and styles */
+.booking-id-col {
+    width: 100px;
+}
+
+.service-name-col {
+    width: 200px;
+}
+
+.user-name-col {
+    width: 150px;
+}
+
+.date-time-col {
+    width: 180px;
+}
+
+.status-col {
+    width: 120px;
+}
+
+.cost-col {
+    width: 100px;
+}
+
+.actions-col {
+    width: 100px;
+}
+
+/* Prevent text wrapping in cells */
+table td {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Add max-width to cells that might need truncation */
+.truncate {
+    max-width: 200px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* Status badge styles */
+.status-badge {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.status-badge.pending {
+    background-color: #ffeeba;
+    color: #856404;
+}
+
+.status-badge.active {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.status-badge.completed {
+    background-color: #cce5ff;
+    color: #004085;
+}
+
+.status-badge.cancelled {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+/* Action buttons */
+.action-buttons {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+}
+
+.action-buttons button {
+    width: 32px;
+    height: 32px;
+    border-radius: 6px;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+    background: transparent;
+}
+
+.edit-btn {
+    color: #2196F3;
+}
+
+.edit-btn:hover {
+    background: rgba(33, 150, 243, 0.1);
+    transform: translateY(-2px);
+}
+
+.delete-btn {
+    color: #DC3545;
+}
+
+.delete-btn:hover {
+    background: rgba(220, 53, 69, 0.1);
+    transform: translateY(-2px);
+}
+
+.action-buttons i {
+    font-size: 18px; /* Adjust icon size */
+}
+
+/* Add subtle shadow on hover */
+.action-buttons button:hover {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Active state for buttons */
+.action-buttons button:active {
+    transform: translateY(0);
+}
+
+/* Add New Booking button */
+.btn-primary {
+    background-color: var(--text-color);
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #0069d9;
+    border-color: #0062cc;
+    transform: translateY(-2px);
+}
+
+/* Hover effect on table rows */
+tbody tr {
+    transition: all 0.3s ease;
+}
+
+tbody tr:hover {
+    background: rgba(255, 255, 255, 0.6);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 1400px) {
+    .table-container {
+        margin: 12px;
+        padding: 16px;
+    }
+    
+    .table-header {
+        padding: 0 8px;
+        margin-bottom: 16px;
+    }
+}
+
+/* Add ellipsis for very long text */
+.truncate-text {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 2; /* Limit to 2 lines */
+    -webkit-box-orient: vertical;
+}
+
+/* Modal Styles */
+.booking-details {
+    padding: 16px;
+}
+
+.detail-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.booking-id {
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--text-color);
+}
+
+.detail-section {
+    margin-bottom: 24px;
+}
+
+.detail-section h6 {
+    color: var(--text-color);
+    font-weight: 600;
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid rgba(92, 64, 51, 0.1);
+}
+
+.detail-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.detail-item label {
+    font-size: 12px;
+    color: #666;
+    margin-bottom: 4px;
+    display: block;
+}
+
+.detail-item p {
+    margin: 0;
+    font-size: 14px;
+    color: var(--text-color);
+    font-weight: 500;
+}
+
+.detail-item p.cost {
+    font-size: 16px;
+    font-weight: 600;
+    color: #28a745;
+}
+
+.location {
+    font-size: 14px;
+    color: var(--text-color);
+    margin: 0;
+}
+
+/* Hover effect for table rows */
+tbody tr:hover {
+    background: rgba(255, 255, 255, 0.6);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Remove the bottom scrollbar */
+body {
+    overflow: hidden; /* This will remove the bottom scrollbar */
+}
+
+/* Notification styles */
+.notification {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 15px 25px;
+    border-radius: 8px;
+    color: white;
+    font-weight: 500;
+    z-index: 1060;
+    animation: slideIn 0.3s ease-out;
+}
+
+.notification.success {
+    background-color: #28a745;
+}
+
+.notification.error {
+    background-color: #dc3545;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* Modal form styles */
+.modal-content {
+    border-radius: 12px;
+}
+
+.modal-header {
+    background-color: var(--text-color);
+    color: white;
+    border-radius: 12px 12px 0 0;
+}
+
+.modal-body {
+    padding: 24px;
+}
+
+.form-label {
+    color: var(--text-color);
+    font-weight: 500;
+}
+
+.form-control {
+    border-radius: 8px;
+    border: 1px solid rgba(92, 64, 51, 0.2);
+    padding: 8px 12px;
+}
+
+.form-control:focus {
+    border-color: var(--text-color);
+    box-shadow: 0 0 0 0.2rem rgba(92, 64, 51, 0.25);
+}
+
+/* Delete confirmation modal */
+.modal-content.delete-modal {
+    border-left: 4px solid #dc3545;
+}
+
+/* Button hover states */
+.btn-danger:hover {
+    background-color: #c82333;
+    border-color: #bd2130;
+}
+
+.btn-primary:hover {
+    background-color: #0069d9;
+    border-color: #0062cc;
+}

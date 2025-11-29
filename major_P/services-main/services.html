@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HelperHive - Expert Home Services</title>
+    <link rel="stylesheet" href="services.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <h1>HELPERHIVE</h1>
+            <div class="nav">
+                <form class="search-form" action="#" method="get">
+                    <input type="text" placeholder="Search services..." class="search-input">
+                    <button type="submit" class="search-btn">Search</button>
+                </form>
+                <a href="#">HELP</a>
+                <a href="../login_page/login.html">SIGN IN</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+      <div class="content">
+        <div class="text-section">
+            <h2>Expert Home Services at Your Fingertips</h2>
+            <p>
+                Simplify your life with our comprehensive range of home services, accessible with just a few taps.
+                From repairs and maintenance to renovations and cleaning, our trusted network of skilled professionals 
+                is dedicated to providing exceptional service right to your door.
+            </p>
+        </div>
+
+        <!-- Slider Box/Container -->
+        <div class="slider-box">
+            <div class="slider-container">
+                <div class="slider">
+                    <div class="slide active">
+                        <img src="../images/helpe1.jpg" alt="Home repair">
+                    </div>
+                    <div class="slide">
+                        <img src="../images/helper3.jpg" alt="Woodwork and tools">
+                    </div>
+                    <div class="slide">
+                        <img src="../images/helper2.jpg" alt="Electrical work">
+                    </div>
+                </div>
+                <div class="slider-dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+            </div>
+        </div>
+      </div>
+
+        <!-- Services Section after scrolling -->
+        <section class="services">
+            <h2>Services</h2>
+             <div class="services-grid">
+                <div class="service-card">
+                  <img src="../images/helper5.jpg" alt="Furniture Assembly">
+                  <h3>Furniture Assembly</h3>
+                  <select name="Furniture Assembly" id="furniture-service" onchange="redirectToService(this)">
+                    <option value="select" align="center" disabled selected>Sub-Services</option>
+                    <option value="Bed Assembly">Bed Assembly</option>
+                    <option value="Dresser/Desk Assembly">Dresser/Desk Assembly</option>
+                    <option value="Table Assembly">Table Assembly</option>
+                    <option value="Wardrobe Assembly">Wardrobe Assembly</option>
+                  </select>
+              </div>
+      
+              <div class="service-card">
+                  <img src="../images/helper7.jpg" alt="Cleaning">
+                  <h3>Cleaning</h3>
+                  <select name="Cleaning" id="cleaning-service" onchange="redirectToService(this)">
+                    <option value="select" align="center" disabled selected>Sub-Services</option>
+                    <option value="Deep Cleaning">Deep Cleaning</option>
+                    <option value="Move Cleaning">Move Cleaning</option>
+                    <option value="Move Out Cleaning">Move Out Cleaning</option>
+                    <option value="General House Cleaning">General House Cleaning</option>
+                  </select>
+              </div>
+      
+              <!-- Add unique IDs for other service categories -->
+              <div class="service-card">
+                  <img src="../images/helper6.jpg" alt="Mounting & Installing">
+                  <h3>Mounting & Installing</h3>
+                  <select name="Mounting" id="mounting-service" onchange="redirectToService(this)">
+                    <option value="select" align="center" disabled selected>Sub-Services</option>
+                    <option value="Hang Mirror & Decor">Hang Mirror & Decor</option>
+                    <option value="Install Blinds">Install Blinds</option>
+                    <option value="Mount & Anchor Install">Mount & Anchor Install</option>
+                    <option value="Shelves, Rod & Hooks Install">Shelves, Rod & Hooks Install</option>
+                  </select>
+              </div>    
+
+              <div class="service-card">
+                  <img src="../images/helper8.jpg" alt="Plumbing">
+                  <h3>Plumbing</h3>
+                  <select name="Plumbing" id="plumbing-service" onchange="redirectToService(this)">
+                      <option value="select" align="center" disabled selected>Sub-Services</option>
+                      <option value="Plumbing">Plumbing</option>
+                      <option value="Leakage">Leakage</option>
+                      <option value="Water Issue">Water Issue</option>
+                      <option value="Drainage">Drainage</option>
+                    </select>
+              </div>
+
+                <div class="service-card">
+                    <img src="../images/helper9.jpg" alt="Moving & Shifting">
+                    <h3>Moving & Shifting</h3>
+                    <select name="Moving" id="moving-service" onchange="redirectToService(this)">
+                      <option value="select" align="center" disabled selected>Sub-Services</option>
+                      <option value="Heavy Lifting & Loading">Heavy Lifting & Loading</option>
+                      <option value="Trash & Furniture Removal">Trash & Furniture Removal</option>
+                      <option value="Trucked Assisted">Trucked Assisted</option>
+                      <option value="Rearrange Furniture">Rearrange Furniture</option>
+                    </select>
+                </div>
+
+                <div class="service-card">
+                    <img src="../images/helper10.jpg" alt="Outdoor Cleaning">
+                    <h3>Outdoor Cleaning</h3>
+                    <select name="Outdoor Cleaning" id="outdoor-service" onchange="redirectToService(this)">
+                      <option value="select" align="center" disabled selected>Sub-Services</option>
+                      <option value="Yard Work">Yard Work</option>
+                      <option value="Lawn Care">Lawn Care</option>
+                      <option value="Branch & Medget">Branch & Medget</option>
+                      <option value="Gardening and Weeding">Gardening and Weeding</option>
+                    </select>
+                </div>
+
+                <div class="service-card">
+                  <img src="../images/helper11.jpg" alt="Outdoor Cleaning">
+                  <h3>Home Indoor Services</h3>
+                  <select name="Indoor Services" id="indoor-service" onchange="redirectToService(this)">
+                    <option value="select" align="center" disabled selected>Sub-Services</option>
+                    <option value="Wall Repair">Wall Repair</option>
+                    <option value="Flooring Repair">Flooring Repair</option>
+                    <option value="Concrete and Brice Repair">Concrete and Brice Repair</option>
+                    <option value="General Repair">General Repair</option>
+                  </select>
+              </div>
+
+              <div class="service-card">
+                <img src="../images/helper12.jpg" alt="Outdoor Cleaning">
+                <h3>Painting</h3>
+                <select name="Painting" id="painting-service" onchange="redirectToService(this)">
+                  <option value="select" align="center" disabled selected>Sub-Services</option>
+                  <option value="Indoor Painting">Indoor Painting</option>
+                  <option value="Outdoor Painting">Outdoor Painting</option>
+                  <option value="Wallpapering">Wallpapering</option>
+                  <option value="Wallpaper Removal">Wallpaper Removal</option>
+                </select>
+            </div>
+ 
+            <div class="service-card">
+              <img src="../images/helper13.jpg" alt="Outdoor Cleaning">
+              <h3>Electrical and Appliences</h3>
+              <select name="Outdoor cleaning" id="electric-service" onchange="redirectToService(this)">
+                <option value="select" align="center" disabled selected>Sub-Services</option>
+                <option value="Electrical Repair">Electrical Repair</option>
+                <option value="Appliences and Installation ">Appliences and Installation</option>
+                <option value="Wiring Repair">Wiring Repair</option>
+                <option value="Machine Repair">Machine Repair</option>
+              </select>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="footer">
+        <div class="footer-part-1">
+          <div class="footer-content">
+            <h4>"From Leaky Faucets to Dusty <br>Corners, We’ve Got You Covered!"</h4>
+            <p>From fixing leaky faucets to handling household chores, we provide comprehensive solutions for all your home needs. Our services cover a wide range, ensuring you're always taken care of."</p>
+          </div>
+          <div class="get-in-touch">
+            <button class="touch-button">Get in touch</button>
+          </div>
+        </div>
+        <hr class="horizontal-rule">
+        <div class="footer-part-2">
+        <div class="div1">
+          <div class="logo-footer">
+            <img  class=" logo2" src="../images/logo1.png" alt="logo">
+        </div>
+          <div class="text">
+            <h2>HelperHive</h2>
+            <h4>Owned by driven by us</h4>
+          </div>
+        </div>
+        <div class="div2">
+          <div class="links">
+          <a href="../services-main/services.html">Services</a>
+          <a href="#">Digital marketing</a>
+          <a href="#">Website design</a>
+          <a href="#">Development</a>
+          <a href="#">Graphic design</a>
+          </div>
+        </div>
+        <div class="div2">
+          <div class="links">
+            <a href="../home page/index.html">Home</a>
+            <a href="../services-main/services.html">Services</a>
+            <a href="../aboutus/about.html">About Us</a>
+            <a href="../blog/blog.html">Blogs</a>
+            <a href="../contactus/contact.html">Contact Us</a>
+            </div>
+        </div>
+        <div class="contact-info">
+          <h3>CONTACT INFORMATION</h3>
+          <p>C94-104, Vijay Nagar,<br> Scheme 54 PU4, Indore,<br> Madhya Pradesh</p>
+          <p>+91-9098166651</p>
+          <p>helperhive46@gmail.com</p>
+      </div>
+    
+        </div>
+        <hr class="horizontal-rule">
+        <h5 class="copyright">copyright : @SVVV-University </h5>
+      </div>
+  </footer>
+
+
+    <script src="services.js"></script>
+</body>
+</html>
+
+
+
+<!-- Select 1: Furniture Assembly
+<select name="Furniture Assembly" id="furniture-service" onchange="navigateToService('furniture-service')">
+  <option value="">Sub-Services</option>
+  <option value="bed-assembly.html">Bed Assembly</option>
+  <option value="dresser-desk-assembly.html">Dresser/Desk Assembly</option>
+  <option value="table-assembly.html">Table Assembly</option>
+  <option value="wardrobe-assembly.html">Wardrobe Assembly</option>
+</select>
+
+ Select 2: Cleaning Services 
+<select name="Cleaning Service" id="cleaning-service" onchange="navigateToService('cleaning-service')">
+  <option value="">Select Service</option>
+  <option value="house-cleaning.html">House Cleaning</option>
+  <option value="office-cleaning.html">Office Cleaning</option>
+  <option value="carpet-cleaning.html">Carpet Cleaning</option>
+</select>
+
+ Select 3: Plumbing Services 
+<select name="Plumbing Service" id="plumbing-service" onchange="navigateToService('plumbing-service')">
+  <option value="">Plumbing Services</option>
+  <option value="pipe-repair.html">Pipe Repair</option>
+  <option value="leak-fix.html">Leak Fix</option>
+  <option value="drain-cleaning.html">Drain Cleaning</option>
+</select>
+
+<script>
+function navigateToService(selectId) {
+  const selectedOption = document.getElementById(selectId).value;
+
+  // Check if an option is selected (not the default one)
+  if (selectedOption) {
+      window.location.href = selectedOption;  // Navigate to the selected file/page
+  }
+}
+</script> -->

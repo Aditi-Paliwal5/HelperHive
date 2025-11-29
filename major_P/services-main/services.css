@@ -1,0 +1,436 @@
+/* Ensure body height covers full screen */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f9f4eb;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+/* Fix header at the top */
+header {
+  background-color: #8c5320;
+  padding: 10px 0;
+  color: white;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  background-color: #8c5320;
+  height: 60px;
+}
+
+.header-container h1 {
+  font-size: 28px;
+}
+
+.nav {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 16px;
+  background-color: #a86b3b;
+  border-radius: 5px;
+  margin-right: 8px;
+}
+/* Search form styling */
+.search-form {
+  display: flex;
+  align-items: center;
+  margin: 0 20px; /* Adjust spacing between HELP and SIGN IN */
+}
+
+.search-input {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  outline: none;
+  width: 200px;
+  transition: width 0.3s ease; 
+}
+
+.search-input:focus {
+  width: 250px;
+  border-color: #8c5320; 
+}
+
+.search-btn {
+  background-color: #8c5320; 
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 20px;
+  margin-left: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease; 
+}
+
+.search-btn:hover {
+  background-color: #a86b3b; 
+} 
+
+/* Ensure the main content takes into account the fixed header height */
+main {
+  margin-top: 80px; /* Adjust based on header height */
+  padding: 20px;
+}
+
+/* Content layout (Text + Slider) */
+.content {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  gap: 30px;
+  padding: 30px 0;
+  flex-wrap: wrap; /* Ensure content wraps on smaller screens */
+}
+
+/* Text section with enhanced styling */
+.text-section {
+  flex: 1;
+  text-align: center;
+  background-color: #fff8e1; /* Soft background color to make the section stand out */
+  padding: 30px;
+  border-radius: 15px; /* Rounded corners */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* Soft shadow for depth */
+  border-left: 6px solid #8c5320; /* Decorative border on the left */
+  transition: transform 0.3s ease; /* Add slight animation on hover */
+}
+
+.text-section:hover {
+  transform: translateY(-5px); /* Lift effect on hover */
+}
+
+.text-section h2 {
+  font-size: 28px; /* Larger font size */
+  color: #8c5320; /* Accent color for the heading */
+  font-weight: bold;
+  margin-bottom: 15px;
+  text-transform: uppercase; /* Capitalize for emphasis */
+  letter-spacing: 2px; /* Spacing between letters for a modern look */
+}
+
+.text-section p {
+  font-size: 18px; /* Increase font size for better readability */
+  line-height: 1.6; /* Increase line height for text clarity */
+  color: #555; /* Slightly softer color for body text */
+}
+
+/* Slider Box */
+.slider-box {
+  flex: 1;
+  border: 2px solid #8c5320; /* The box border */
+  padding: 20px; /* Adds padding around the slider */
+  border-radius: 10px; /* Rounded corners */
+  background-color: #fff8e1; /* Background color of the box */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Optional box shadow for depth */
+}
+
+/* Slider Styles */
+.slider-container {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+}
+
+.slider {
+  position: relative;
+  width: 100%;
+  height: 300px;
+  overflow: hidden;
+}
+
+.slide {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+}
+
+.slide.active {
+  opacity: 1;
+}
+
+.slider img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.slider-dots {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.dot {
+  height: 10px;
+  width: 10px;
+  margin: 5px;
+  background-color: #8c5320;
+  border-radius: 50%;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.dot.active {
+  background-color: #333;
+}
+
+/* Services Section */
+.services {
+  padding: 50px 20px;
+  background-color: #f9f4eb;
+  margin-top: 50px; /* Spacing after the slider box */
+}
+
+.services h2 {
+  text-align: center;
+  font-size: 2em;
+  margin-bottom: 30px;
+  color: #a0522d;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3-column layout for larger screens */
+  gap: 20px; /* Space between service cards */
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.service-card {
+  background-color: #fff8e1;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-10px); /* Elevates card on hover */
+}
+
+.service-card img {
+  width: 100%; /* Ensure images scale responsively */
+  height: 200px;
+  object-fit: cover;
+  margin-bottom: 10px;
+  border-radius: 8px; /* Rounded corners for images */
+}
+
+.service-card h3 {
+  font-size: 1.3em;
+  margin-bottom: 10px;
+  color: #3d3d3d;
+}
+
+.service-card select {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  font-family: Arial, sans-serif;
+  color: #333;
+  background-color: #f9f4eb; /* Light background color */
+  border: 2px solid #8c5320; /* Match the theme color */
+  border-radius: 8px; /* Rounded corners */
+  appearance: none; /* Remove default arrow for custom styling */
+  outline: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Light shadow for depth */
+  margin-bottom: 20px; /* Add spacing below */
+}
+
+.service-card select:hover {
+  background-color: #fff; /* White background on hover */
+  border-color: #a0522d; /* Darker border on hover */
+}
+
+/* Dropdown on Focus (when clicked) */
+.service-card select:focus {
+  border-color: #a0522d; /* Darker border when focused */
+  box-shadow: 0 0 8px rgba(128, 64, 32, 0.3); /* Glowing effect on focus */
+}
+
+/* Option Styling */
+.service-card option {
+  padding: 10px;
+  font-size: 16px;
+  background-color: #fff8dc;
+  color: #333;
+  cursor: pointer;
+}
+
+/* Remove default dropdown arrow for IE */
+.service-card select::-ms-expand {
+  display: none;
+}
+
+/* Media Query for Responsiveness */
+@media (max-width: 1024px) {
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr); /* 2-column layout for tablet screens */
+  }
+
+  .service-card img {
+    height: 150px; /* Adjust image height for smaller screens */
+  }
+}
+
+@media (max-width: 768px) {
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr); /* 2-column layout for tablets */
+  }
+
+  .service-card img {
+    height: 120px; /* Adjust image size for smaller tablets */
+  }
+}
+
+@media (max-width: 480px) {
+  .services-grid {
+    grid-template-columns: 1fr; /* 1-column layout for mobile devices */
+  }
+
+  .service-card img {
+    height: 100px; /* Further adjust image size for mobile */
+  }
+}
+
+footer{ 
+  height: 730px;
+  width: 100%;
+  /* border: 2px solid crimson; */
+  background: #fdf4e3;
+  /* display: flex; */
+  /* border-radius: 40px; */
+  /* margin: 10px 10px; */
+  
+}
+.footer-content{
+width: 60%;
+/* border: 2px solid green; */
+height: auto;
+}
+.get-in-touch{
+width: 40%;
+/* border: 2px solid blue; */
+height: 300px;
+}
+.footer-content h4{
+  color: #5C4033;
+  font-size: 45px;
+  margin-left: 80px;
+}
+.footer-content p{
+  color: #5C4033;
+  margin-left: 80px;
+}
+.touch-button{
+  background:  #a0522d;
+  color: #fdf4e3;
+  position: absolute;
+ border: none;
+  top: 10px;
+  right: 10px;
+  padding: 10px 20px;
+  margin: 50px;
+  border-radius: 20px;
+}
+
+.get-in-touch{
+  position: relative;
+}
+.footer-part-1{
+  display: flex;
+  /* border: 2px solid crimson; */
+  border-radius: 20px;
+  margin: 10px 10px;
+}
+
+.horizontal-rule{
+  width: 90%;
+  border: 0.5px solid  #a0522d;
+}
+.footer-part-2{
+  /* border: 2px solid red; */
+  width: 100%;
+  height: auto;
+  display: flex;
+}
+.div1{
+  /* border: 2px solid green; */
+  height :200px;
+  width: 30%;
+  margin-top: 30px;
+  margin-left: 80px;
+  display: flex;
+  padding-top: 30px;
+  padding-left: 30px;
+}
+.text{
+  color: #5C4033;
+  margin-left: 20px;
+}
+.logo2{
+  height: 100px;
+  width: 120px;
+  /* border-radius: 50px; */
+}
+.text h2{
+  font-size: 30px;
+}
+.div2{
+  /* border: 2px solid white; */
+  height:auto;
+  width: 15%;
+  margin-top: 30px; 
+}
+.links a{
+ color: #5C4033;
+ text-decoration: none;
+ margin-bottom: 5px;
+}
+.links a:hover{
+text-decoration: underline;
+text-decoration-color: #5C4033;
+
+}
+.links{
+  display: flex;
+ flex-direction: column;
+ gap: 25px;
+ justify-content: flex-end;
+ float: right;
+ padding-right: 20px;
+ padding-top: 70px;
+}
+.copyright{
+  color: #5C4033;
+  margin-left: 80px;
+  font-size: larger;
+  text-align: center;
+}
+.contact-info{
+  margin-top: 80px;
+  margin-left: 60px;
+
+}
+

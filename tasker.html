@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskRabbit Landing</title>
+    <!-- <link rel="stylesheet" href="/major_P/become a tasker/become.css"> -->
+     <link rel="stylesheet" href="tasker.css">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #FFF8DC;
+            color: #5C4033;
+            /* font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; */
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .hero-section {
+            display: flex;
+            gap: 4rem;
+            align-items: center;
+            min-height: 80vh;
+        }
+
+        .hero-image {
+            flex: 1;
+            max-width: 50%;
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .hero-content {
+            flex: 1;
+            padding: 2rem;
+            background-color: #D2B48C;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .flexible-work {
+            padding: 6rem 0;
+        }
+
+        .flexible-work-header {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 4rem;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 3rem;
+        }
+
+        .feature {
+            text-align: left;
+        }
+
+        .feature img {
+            width: 48px;
+            height: 48px;
+            margin-bottom: 1rem;
+        }
+
+        .getting-started {
+            padding: 6rem 0;
+        }
+
+        .getting-started h2 {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 3rem 2rem;
+        }
+
+        .step {
+            text-align: left;
+        }
+
+        .step img {
+            width: 40px;
+            height: 40px;
+            margin-bottom: 1rem;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+            color: #5C4033;
+        }
+
+        h2 {
+            font-size: 2.25rem;
+            color: #5C4033;
+            margin-bottom: 1rem;
+        }
+
+        h3 {
+            font-size: 1.5rem;
+            color: #5C4033;
+            margin: 1rem 0;
+        }
+
+        p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            color: #5C4033;
+            margin: 0;
+        }
+
+        /* FAQ Styles */
+        .faq {
+            padding: 6rem 0;
+        }
+
+        .faq h2 {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .faq-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .faq-item {
+            border-bottom: 1px solid #5C4033;
+        }
+
+        .faq-question {
+            width: 100%;
+            text-align: left;
+            padding: 1.5rem 0;
+            background: none;
+            border: none;
+            color: #5C4033;
+            font-size: 1.1rem;
+            font-weight: 500;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .faq-question:hover {
+            opacity: 0.8;
+        }
+
+        .faq-question svg {
+            transition: transform 0.3s ease;
+        }
+
+        .faq-question[aria-expanded="true"] svg {
+            transform: rotate(180deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+            padding-right: 2rem;
+        }
+
+        .faq-answer p {
+            padding-bottom: 1.5rem;
+            margin: 0;
+        }
+
+        @media (max-width: 1024px) {
+            .features, .steps {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero-section {
+                flex-direction: column;
+                gap: 2rem;
+            }
+
+            .hero-image {
+                max-width: 100%;
+            }
+
+            .features, .steps {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .flexible-work, .getting-started, .faq {
+                padding: 3rem 0;
+            }
+        }
+    </style>
+</head>
+<body>
+  <header>
+    <div class="header-container">
+        <h1>HELPERHIVE</h1>
+        <div class="nav">
+            <a href="../services-main/services.html">Services</a>
+            <form class="search-form" action="#" method="get">
+                <input type="text" placeholder="Search services..." class="search-input">
+                <button type="submit" class="search-btn">Search</button>
+            </form> 
+            <a href="#">HELP</a>
+            <a href="../login_page/login.html">SIGN IN</a>
+        </div>
+    </div>
+  </header>
+    <div class="container">
+        <section class="hero-section">
+            <div class="hero-image">
+                <img src="https://www.taskrabbit.com/v3/assets/group-61-f9c4ed29423ef98b38ccc784ddff3996.jpg" alt="TaskRabbit service provider assembling furniture">
+            </div>
+            <div class="hero-content">
+                <h1>What is HelperHive?</h1>
+                <p>Helper-Hive connects busy people in need of help with trusted local Taskers who can lend a hand with everything from home repairs to errands. As a Tasker, you can get paid to do what you love, when and where you want — all while saving the day for someone in your city.</p>
+                <button class="get-started-btn" onclick="openModal()">Get Started</button>
+            </div>
+        </section>
+
+        <section class="flexible-work">
+            <div class="flexible-work-header">
+                <h2>Flexible work, at your fingertips</h2>
+                <p>Find local jobs that fit your skills and schedule.<br>With TaskRabbit, you have the freedom and support to be your own boss.</p>
+            </div>
+            
+            <div class="features">
+                <div class="feature">
+                    <img src="https://cdn-icons-png.flaticon.com/512/3281/3281289.png" alt="Calendar icon">
+                    <h3>Be your own boss</h3>
+                    <p>Work how, when, and where you want. Offer services in 50+ categories and set a flexible schedule and work area.</p>
+                </div>
+                <div class="feature">
+                    <img src="https://cdn-icons-png.flaticon.com/512/2489/2489756.png" alt="Money icon">
+                    <h3>Set your own rates</h3>
+                    <p>You keep 100% of what you charge, plus tips! Invoice and get paid directly through our secure payment system.</p>
+                </div>
+                <div class="feature">
+                    <img src="https://cdn-icons-png.flaticon.com/512/3113/3113022.png" alt="Growth chart icon">
+                    <h3>Grow your business</h3>
+                    <p>We connect you with clients in your area, and ways to market yourself — so you can focus on what you do best.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="getting-started">
+            <h2>Getting Started</h2>
+            <div class="steps">
+                <div class="step">
+                    <img src="https://cdn-icons-png.flaticon.com/512/1077/1077114.png" alt="Sign up icon">
+                    <h3>1. Sign up</h3>
+                    <p>Create your account. Then download the Tasker app to continue registration.</p>
+                </div>
+                <div class="step">
+                    <img src="https://cdn-icons-png.flaticon.com/512/1077/1077063.png" alt="Profile icon">
+                    <h3>2. Build your profile</h3>
+                    <p>Select what services you want to offer and where.</p>
+                </div>
+                <div class="step">
+                    <img src="https://cdn-icons-png.flaticon.com/512/1828/1828640.png" alt="Verify icon">
+                    <h3>3. Verify your eligibility to task</h3>
+                    <p>Confirm your identity and submit business verifications, as required.</p>
+                </div>
+                <div class="step">
+                    <img src="https://cdn-icons-png.flaticon.com/512/2489/2489756.png" alt="Payment icon">
+                    <h3>4. Pay registration fee</h3>
+                    <p>In applicable cities, we charge a $25 registration fee that helps us provide the best service to you.</p>
+                </div>
+                <div class="step">
+                    <img src="https://cdn-icons-png.flaticon.com/512/2693/2693507.png" alt="Schedule icon">
+                    <h3>5. Set your schedule and work area</h3>
+                    <p>Set your weekly availability and opt in to receive same-day jobs.</p>
+                </div>
+                <div class="step">
+                    <img src="https://cdn-icons-png.flaticon.com/512/3281/3281289.png" alt="Jobs icon">
+                    <h3>6. Start getting jobs</h3>
+                    <p>Grow your business on your own terms.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq">
+            <h2>Your questions, answered</h2>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        What's required to become a Tasker?
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>To become a Tasker, you must be 18 years or older, have a checking account, credit card, smartphone, and pass a background check. You'll also need to provide required tax information.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        Do I need experience to task?
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>While experience is helpful, it's not always required. You should be confident in your skills for the categories you choose to task in.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        How do I get jobs?
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Once your account is approved, you'll receive job opportunities based on your skills and availability. You can choose which jobs to accept.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        How do I get paid?
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Payment is processed directly through the TaskRabbit platform. You'll receive payments via direct deposit to your registered bank account.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        Where does TaskRabbit operate?
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>TaskRabbit operates in major cities across the United States, UK, Canada, and other countries. Check our website for the most current list of locations.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        What categories can I task in on TaskRabbit?
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>TaskRabbit offers over 50 categories including furniture assembly, home repairs, moving, cleaning, and more. You can choose multiple categories based on your skills.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        How long does it take for my registration to be processed?
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Registration processing typically takes 3-5 business days after you've submitted all required information and documentation.</p>
+                    </div>
+                </div>
+        </section>
+    </div>
+
+    <div id="registration-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <h2>Create your account</h2>
+            <p class="modal-subtitle">Create an account to get started. Then we'll text you a link to download the Tasker app to complete your registration.</p>
+            
+            <form id="registration-form" onsubmit="handleSubmit(event)">
+                <div class="form-field">
+                    <input type="email" id="email" required placeholder="Email">
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-field">
+                        <input type="text" id="firstName" required placeholder="First Name">
+                    </div>
+                    <div class="form-field">
+                        <input type="text" id="lastName" required placeholder="Last Name">
+                    </div>
+                </div>
+                
+                <div class="form-field phone-field">
+                    <select id="countryCode">
+                        <option value="+1">IN +91</option>
+                        <!-- Add more country codes as needed -->
+                    </select>
+                    <input type="tel" id="phone" required placeholder="Mobile Phone">
+                </div>
+                
+                <div class="form-field">
+                    <input type="password" id="password" required placeholder="Create a password">
+                </div>
+                
+                <div class="form-field checkbox-field">
+                    <input type="checkbox" id="terms" required>
+                    <label for="terms">I acknowledge I am a sole proprietor.</label>
+                </div>
+                
+                <p class="terms-text">By clicking below and creating an account, I agree to TaskRabbit's <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>.</p>
+                
+                <button type="submit" class="submit-btn">Create account</button>
+                
+                <p class="login-link">Already have an account? <a href="#">Sign in</a></p>
+            </form>
+        </div>
+
+    </div>
+<footer>
+        <div class="footer">
+          <div class="footer-part-1">
+            <div class="footer-content">
+              <h4>"From Leaky Faucets to Dusty <br>Corners, We’ve Got You Covered!"</h4>
+              <p>From fixing leaky faucets to handling household chores, we provide comprehensive solutions for all your home needs. Our services cover a wide range, ensuring you're always taken care of."</p>
+            </div>
+            <div class="get-in-touch">
+              <button class="touch-button">Get in touch</button>
+            </div>
+          </div>
+          <hr class="horizontal-rule">
+          <div class="footer-part-2">
+          <div class="div1">
+            <div class="logo-footer">
+              <img  class=" logo2" src="../images/logo1.jpg" alt="logo">
+          </div>
+            <div class="text">
+              <h2>HelperHive</h2>
+              <h4>Owned by driven by us</h4>
+            </div>
+          </div>
+          <div class="div2">
+            <div class="links">
+            <a href="#">Services</a>
+            <a href="#">Digital marketing</a>
+            <a href="#">Website design</a>
+            <a href="#">Development</a>
+            <a href="#">Graphic design</a>
+            </div>
+          </div>
+          <div class="div2">
+            <div class="links">
+              <a href="#">Home</a>
+              <a href="#">Services</a>
+              <a href="#">About Us</a>
+              <a href="#">Blogs</a>
+              <a href="#">Contact Us</a>
+              </div>
+          </div>
+          <div class="contact-info">
+            <h3>CONTACT INFORMATION</h3>
+            <p>C94-104, Vijay Nagar,<br> Scheme 54 PU4, Indore,<br> Madhya Pradesh</p>
+            <p>+91-9098166651</p>
+            <p>helperhive46@gmail.com</p>
+        </div>
+      
+          </div>
+          <hr class="horizontal-rule">
+          <h5 class="copyright">copyright : @SVVV-University </h5>
+        </div>
+    </footer>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const faqQuestions = document.querySelectorAll('.faq-question');
+            
+            faqQuestions.forEach(question => {
+                question.addEventListener('click', () => {
+                    const answer = question.nextElementSibling;
+                    const isExpanded = question.getAttribute('aria-expanded') === 'true';
+                    
+                    // Close all other answers
+                    faqQuestions.forEach(q => {
+                        if (q !== question) {
+                            q.setAttribute('aria-expanded', 'false');
+                            q.nextElementSibling.style.maxHeight = '0';
+                        }
+                    });
+
+                    // Toggle current answer
+                    question.setAttribute('aria-expanded', !isExpanded);
+                    if (!isExpanded) {
+                        answer.style.maxHeight = answer.scrollHeight + 'px';
+                    } else {
+                        answer.style.maxHeight = '0';
+                    }
+                });
+            });
+        });
+
+        function openModal() {
+    const modal = document.getElementById('registration-modal');
+    modal.style.display = 'block';
+    document.body.style.overflow = 'hidden';
+    // Trigger reflow to ensure transition works
+    modal.offsetHeight;
+    modal.classList.add('show');
+}
+
+function closeModal() {
+    const modal = document.getElementById('registration-modal');
+    modal.classList.remove('show');
+    // Wait for animation to complete before hiding
+    setTimeout(() => {
+        modal.style.display = 'none';
+        document.body.style.overflow = 'auto';
+    }, 300); // Match this with your transition duration
+}
+
+// Update the window click handler
+window.onclick = function(event) {
+    const modal = document.getElementById('registration-modal');
+    if (event.target === modal) {
+        closeModal();
+    }
+}
+    </script>
+</body>
+</html

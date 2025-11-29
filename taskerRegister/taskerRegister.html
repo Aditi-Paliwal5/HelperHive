@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tasker Registration Form</title>
+    <link rel="stylesheet" href="taskerRegister.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <h1>HELPERHIVE</h1>
+            <div class="nav">
+                <a href="#">Services</a>
+                <form class="search-form" action="#" method="get">
+                    <input type="text" placeholder="Search services..." class="search-input">
+                    <button type="submit" class="search-btn">Search</button>
+                </form> 
+                <a href="#">HELP</a>
+                <a href="#">SIGN IN</a>
+
+            </div>
+        </div>
+    </header>
+    <div class="form-container">
+        <h2>Tasker Registration</h2>
+        <form id="taskerForm">
+            <div class="form-group">
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="number">Phone Number:</label>
+                <input type="tel" id="number" name="number" pattern="[0-9]{10}" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="address">Address:</label>
+                <textarea id="address" name="address" rows="3" required></textarea>
+            </div>
+            <div class="form-group">
+                <label for="gender">Gender:</label>
+                <select id="gender" name="gender" required>
+                    <option value="">Select</option>
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="aadhar">Aadhar Number:</label>
+                <input type="text" id="aadhar" name="aadhar" pattern="[0-9]{12}" required>
+            </div>
+            <div class="form-group">
+                <label for="aadharImage">Upload Aadhar Image:</label>
+                <input type="file" id="aadharImage" name="aadharImage" accept="image/*" required>
+            </div>
+            <div class="form-group">
+                <label for="password">Create Password:</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+            <div class="form-group">
+                <label for="confirmPassword">Confirm Password:</label>
+                <input type="password" id="confirmPassword" name="confirmPassword" required>
+                <span id="passwordError" class="error"></span>
+            </div>
+            <div class="form-group">
+                <label for="languages">Languages Known:</label>
+                <input type="text" id="languages" name="languages" placeholder="e.g., Hindi, English">
+            </div>
+            <div class="form-group">
+                <label for="services">Services You Are Skilled In:</label>
+                <input type="text" id="services" name="services" placeholder="e.g., Plumbing, Cleaning">
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Register">
+            </div>
+        </form>
+    </div>
+    <script src="taskerRegister.js"></script>
+</body>
+</html>

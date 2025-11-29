@@ -1,0 +1,182 @@
+/* General Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8dc; /* Light beige background */
+    margin: 0;
+    padding: 0;
+    overflow-y: auto; /* Enable vertical scrolling for the body */
+    box-sizing: border-box;
+}
+
+/* Header Styling */
+header {
+    background-color: #8c5320;
+    padding: 10px 0;
+    color: white;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    background-color: #8c5320;
+    height: 60px;
+}
+
+.header-container h1 {
+    font-size: 28px;
+}
+
+.nav {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 16px;
+    background-color: #a86b3b;
+    border-radius: 5px;
+    margin-right: 8px;
+}
+/* Search form styling */
+ .search-form {
+    display: flex;
+    align-items: center;
+    margin: 0 20px; /* Adjust spacing between HELP and SIGN IN */
+}
+
+.search-input {
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    outline: none;
+    width: 200px;
+    transition: width 0.3s ease; 
+}
+
+.search-input:focus {
+    width: 250px;
+    border-color: #8c5320; 
+}
+
+.search-btn {
+    background-color: #8c5320; 
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+    margin-left: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease; 
+}
+
+.search-btn:hover {
+    background-color: #a86b3b; 
+} 
+/* Main Form Container */
+.form-container {
+    margin: 60px auto;
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2); /* Prominent shadow for depth */
+    width: 90%;
+    max-width: 700px;
+    overflow: hidden;
+    animation: fadeIn 1.5s ease; /* Fade-in animation */
+    box-sizing: border-box;
+}
+
+/* Fade-in Keyframe */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Form Heading */
+.form-container h2 {
+    text-align: center;
+    color: #8c5320; /* Primary heading color */
+    margin-bottom: 20px;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* Form Fields */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #8c5320;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #B68D63;
+    border-radius: 6px;
+    background-color: #fff8dc;
+    font-size: 14px;
+    color: #333;
+    box-sizing: border-box;
+}
+
+.form-group input[type="file"] {
+    padding: 4px; /* File input has default styling */
+}
+
+.form-group input[type="submit"] {
+    background-color: #8c5320;
+    color: #fff;
+    border: none;
+    font-size: 16px;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.form-group input[type="submit"]:hover {
+    background-color: #B68D63;
+}
+
+/* Error Message Styling */
+.error {
+    color: red;
+    font-size: 12px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .form-container {
+        padding: 15px;
+    }
+    .form-container h2 {
+        font-size: 24px;
+    }
+    .form-group input {
+        font-size: 13px;
+        padding: 10px;
+    }
+}

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HelperHive - Expert Home Services</title>
+    <link rel="stylesheet" href="services.css">
+    </head>
+<body>
+    <header>
+        <div class="header-container">
+            <h1>HELPERHIVE</h1>
+            <div class="nav">
+                <form class="search-form" action="#" method="get">
+                    <input type="text" placeholder="Search services..." class="search-input">
+                    <button type="submit" class="search-btn">Search</button>
+                </form>
+                <a href="#">HELP</a>
+                <a href="#">SIGN IN</a>
+                
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="content">
+            <div class="text-section">
+                <h2>Expert Home Services at Your Fingertips</h2>
+                <p>
+                    Simplify your life with our comprehensive range of home services, accessible with just a few taps.
+                    From repairs and maintenance to renovations and cleaning, our trusted network of skilled professionals 
+                    is dedicated to providing exceptional service right to your door.
+                </p>
+            </div>
+
+            <!-- Slider Box/Container -->
+            <div class="slider-box">
+                <div class="slider-container">
+                    <div class="slider">
+                        <div class="slide active">
+                            <img src="../images/helpe1.jpg" alt="Home repair">
+                        </div>
+                        <div class="slide">
+                            <img src="../images/helper3.jpg" alt="Woodwork and tools">
+                        </div>
+                        <div class="slide">
+                            <img src="../images/helper2.jpg" alt="Electrical work">
+                        </div>
+                    </div>
+                    <div class="slider-dots">
+                        <span class="dot active"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="footer"></div>      
+    </main>        
+    <script src="services.js"></script>
+    <script>
+        fetch('../footer/footer.html')
+            .then(response => response.text())
+            .then(data => {
+                // Insert the HTML content into the footer
+                document.getElementById('footer').innerHTML = data;
+    
+                // Load the CSS file dynamically
+                const link = document.createElement('link');
+                link.rel = 'stylesheet';
+                link.href = '../footer/footer.css';  // Path to the CSS file
+                document.head.appendChild(link);
+
+            })
+            .catch(error => console.error('Error loading footer:', error));
+    </script>
+  
+</body>
+</html>

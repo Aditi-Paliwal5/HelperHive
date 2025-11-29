@@ -1,0 +1,330 @@
+/* Reset styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8dc;
+    color: #333;
+}
+
+header {
+    background-color: #8c5320;
+    padding: 10px 0;
+    color: white;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    background-color: #8c5320;
+    height: 60px;
+}
+
+.header-container h1 {
+    font-size: 28px;
+}
+
+.nav {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 16px;
+    background-color: #a86b3b;
+    border-radius: 5px;
+    margin-right: 8px;
+}
+/* Search form styling */
+ .search-form {
+    display: flex;
+    align-items: center;
+    margin: 0 20px; /* Adjust spacing between HELP and SIGN IN */
+}
+
+.search-input {
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    outline: none;
+    width: 200px;
+    transition: width 0.3s ease; 
+}
+
+.search-input:focus {
+    width: 250px;
+    border-color: #8c5320; 
+}
+
+.search-btn {
+    background-color: #8c5320; 
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+    margin-left: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease; 
+}
+
+.search-btn:hover {
+    background-color: #a86b3b; 
+} 
+
+/* Additional Media Query for Mobile Devices */
+@media (max-width: 768px) {
+    .header-container {
+        flex-direction: column; /* Stack logo and nav vertically on small screens */
+        align-items: center;
+    }
+
+    .nav {
+        margin-top: 10px;
+    }
+
+    header h1 {
+        font-size: 24px; /* Reduce font size for smaller screens */
+    }
+}
+
+
+.hero-section {
+    position: relative;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.hero-img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+.overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #8c5320;
+    padding: 20px;
+    color: white;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.overlay p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.overlay a {
+    background-color: white;
+    color: #8c5320;
+    padding: 10px 20px;
+    border: none;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.overlay a:hover {
+    background-color: #d88c4a;
+    color: white;
+}
+
+.service-section {
+    margin: 40px 20px;
+}
+
+.service-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.service-text {
+    flex: 1;
+    margin-top: 100px;
+    background-color: #fff8e1; /* Set a white background for contrast */
+    padding: 20px; /* Add padding for inner spacing */
+    border-radius: 10px; /* Rounded corners */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); /* Add a soft shadow for depth */
+    transition: transform 0.3s ease; /* Smooth transition for hover effect */
+}
+
+.service-text:hover {
+    transform: translateY(-5px); /* Lift effect on hover for interactivity */
+}
+
+.service-text h2 {
+    font-size: 24px;
+    color: #8c5320; /* Header color */
+    margin-bottom: 20px;
+    font-weight: bold; /* Make the header bold */
+    text-align: center; /* Center the heading */
+    position: relative; /* Positioning for decorative element */
+}
+
+.service-text h2::after {
+    content: ''; /* Add a decorative line below the heading */
+    display: block;
+    width: 50px; /* Width of the decorative line */
+    height: 4px; /* Height of the decorative line */
+    background-color: #a86b3b; /* Color of the line */
+    margin: 10px auto; /* Center the line */
+    border-radius: 2px; /* Rounded edges for the line */
+}
+
+.service-text p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #a86b3b; /* Soft color for body text */
+    text-align: justify; /* Justify text for a cleaner look */
+    margin-bottom: 0;
+}
+
+
+.service-image img {
+    width: 100%;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+  /* Footer styles to match header width */
+  .footer {
+    background-color: #fdf4e3;
+    padding: 50px 20px;
+    color: #5C4033;
+    width: 100vw; /* Match footer width to header */
+    margin: 0;
+    box-sizing: border-box;
+  }
+  
+  .footer-part-1 {
+    display: flex;
+    justify-content: left;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-bottom: 30px;
+  }
+  
+  .footer-content {
+    flex: 1;
+    padding-right: 20px;
+  }
+  
+  .footer-content h4 {
+    font-size: 36px;
+    margin-bottom: 10px;
+  }
+  
+  .footer-content p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+  }
+  
+  .get-in-touch {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+  }
+  
+  .touch-button {
+    background-color: #a0522d;
+    color: #fdf4e3;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .touch-button:hover {
+    background-color: #8b4513;
+  }
+  
+  .horizontal-rule {
+    border: 0.5px solid #a0522d;
+    margin: 30px auto;
+    width: 90%;
+  }
+  
+  .footer-part-2 {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+  
+  .div1, .div2, .contact-info {
+    flex: 1;
+    margin-bottom: 20px;
+  }
+  
+  .div1 {
+    display: flex;
+    align-items: center;
+  }
+  
+  .logo2 {
+    width: 150px;
+    height: 150px;
+    margin-right: 20px;
+  }
+  
+  .text h2 {
+    font-size: 24px;
+    margin-bottom: 5px;
+  }
+  
+  .links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .links a {
+    color: #5C4033;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s ease;
+    margin-left: 10px;
+  }
+  
+  .links a:hover {
+    text-decoration: underline;
+  }
+  
+  .contact-info h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+  
+  .contact-info p {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+  
+  .copyright {
+    text-align: center;
+    font-size: 14px;
+    margin-top: 20px;
+    color: #5C4033;
+  }
+  
+  

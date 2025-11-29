@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helper Hive - Check-Availability</title>
+    <link rel="stylesheet" href="check.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="header-container">
+            <h1>HELPERHIVE</h1>
+            <div class="nav">
+                <form class="search-form" action="#" method="get">
+                    <input type="text" placeholder="Search services..." class="search-input">
+                    <button type="submit" class="search-btn">Search</button>
+                </form> 
+                <a href="#">HELP</a>
+                <a href="../login_page/login.html">SIGN IN</a>
+
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+
+        <!-- Step 1: Service Availability -->
+        <div id="step1-content" class="step-content active">
+            <h2><i class="fas fa-map-marker-alt"></i> Check Service Availability</h2>
+            <p>Let us know your location to find out if our services are available in your area!</p>
+            
+            <!-- Form fields -->
+            <div class="form-group">
+                <input type="text" id="locationInput" placeholder="Enter your location">
+                <button id="checkButton">Check Availability</button>
+            </div>
+            <div id="result"></div>
+            <div class="form-group">
+                <input type="text" id="house" placeholder="House No. / Apartment No." required>
+            </div>
+            <div class="form-group">
+                <input type="text" id="landmark" placeholder="Landmark">
+            </div>
+            
+            <!-- Continue button with validation -->
+            <button class="continue-btn" onclick="validateStep1()">Continue</button>
+        </div>
+        
+        <!-- Step 2: Task Option -->
+        <div id="step2-content" class="step-content">
+            <h2><i class="fas fa-tools"></i> Select Your Task Option</h2>
+            <p>How big is your task? Please select one of the options below:</p>
+            <div class="task-options">
+                <label><input type="radio" name="task-time" value="1 hour" required> <span>1 Hour</span></label>
+                <label><input type="radio" name="task-time" value="2 hours"> <span>2 Hours</span></label>
+                <label><input type="radio" name="task-time" value="3 hours"> <span>3 Hours</span></label>
+                <label><input type="radio" name="task-time" value="4 hours"> <span>4 Hours</span></label>
+                <label><input type="radio" name="task-time" value="5+ hours"> <span>5+ Hours (More than 5)</span></label>
+            </div>
+            <button class="continue-btn" onclick="validateStep2()">Continue</button>
+        </div>
+
+        <!-- Step 3: Detail of your Task -->
+        <div id="step3-content" class="step-content">
+            <h2><i class="fas fa-pencil-alt"></i> Detail of Your Task</h2>
+            <p>Please provide us with the details of your task:</p>
+            <div class="form-group">
+                <textarea id="task-details" placeholder="Please enter your task detail..." rows="5" required></textarea>
+            </div>
+            <button class="submit-btn" onclick="validateStep3()">Submit</button>
+        </div>
+    </div>
+
+    <script src="check.js"></script>
+
+</body>
+
+</html>

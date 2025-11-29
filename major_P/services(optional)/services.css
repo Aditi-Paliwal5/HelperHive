@@ -1,0 +1,332 @@
+/* Reset styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f4eb;
+    color: #333;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header {
+    background-color: #8c5320;
+    padding: 10px 0;
+    color: white;
+    width: 100%;
+    position: absolute;
+    top: 0;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.header-container h1 {
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.nav {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 16px;
+    background-color: #a86b3b;
+    border-radius: 5px;
+}
+
+/* Search form styling */
+.search-form {
+    display: flex;
+    align-items: center;
+    margin: 0 20px; /* Adjust spacing between HELP and SIGN IN */
+}
+
+.search-input {
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    outline: none;
+    width: 200px;
+    transition: width 0.3s ease; /* Add transition effect for the width on focus */
+}
+
+.search-input:focus {
+    width: 250px; /* Expands the search bar when focused */
+    border-color: #8c5320; /* Change border color to match theme */
+}
+
+.search-btn {
+    background-color: #8c5320; /* Matches the theme color */
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+    margin-left: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease; /* Smooth color transition */
+}
+
+.search-btn:hover {
+    background-color: #a86b3b; /* Slightly lighter color on hover */
+}
+
+main {
+    padding-top: 55%;
+    display: flex;
+    flex: 1; /* Allows main content to grow and take available space */
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 1200px;
+    gap: 30px;
+    padding-bottom: 50px; /* Adds space between the main content and footer */
+}
+
+
+/* Centering both text and slider */
+.content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+/* Text section centered */
+/* Text section with enhanced styling */
+.text-section {
+    flex: 1;
+    text-align: center;
+    background-color: #fff8e1;  /* Soft background color to make the section stand out */
+    padding: 30px;
+    border-radius: 15px;  /* Rounded corners */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);  /* Soft shadow for depth */
+    border-left: 6px solid #8c5320;  /* Decorative border on the left */
+    transition: transform 0.3s ease;  /* Add slight animation on hover */
+}
+
+.text-section:hover {
+    transform: translateY(-5px);  /* Lift effect on hover */
+}
+
+.text-section h2 {
+    font-size: 28px;  /* Larger font size */
+    color: #8c5320;  /* Accent color for the heading */
+    font-weight: bold;
+    margin-bottom: 15px;
+    text-transform: uppercase;  /* Capitalize for emphasis */
+    letter-spacing: 2px;  /* Spacing between letters for a modern look */
+}
+
+.text-section p {
+    font-size: 18px;  /* Increase font size for better readability */
+    line-height: 1.6;  /* Increase line height for text clarity */
+    color: #555;  /* Slightly softer color for body text */
+    margin-bottom: 0;
+}
+
+/* Optional - add icons or accent images */
+.text-section::before {
+    content: url('path-to-icon.svg'); /* Example of adding an icon above the heading */
+    display: block;
+    margin: 0 auto 20px auto;
+    width: 40px; /* Adjust the size of the icon */
+    height: 40px;
+}
+
+/* Optional media query for responsiveness */
+@media (max-width: 768px) {
+    .text-section {
+        padding: 20px;
+    }
+    .text-section h2 {
+        font-size: 24px;
+    }
+    .text-section p {
+        font-size: 16px;
+    }
+}
+
+
+/* Slider Box */
+.slider-box {
+    flex: 1;
+    border: 2px solid #8c5320; /* The box border */
+    padding: 20px; /* Adds padding around the slider */
+    border-radius: 10px; /* Rounded corners */
+    background-color: #fff; /* Background color of the box */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Optional box shadow for depth */
+}
+
+/* Slider Styles centered */
+.slider-container {
+    position: relative;
+    width: 100%;
+    max-width: 100%; /* Adjust slider width if necessary */
+}
+
+.slider {
+    position: relative;
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+}
+
+.slide {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+}
+
+.slide.active {
+    opacity: 1;
+}
+
+.slider img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.slider-dots {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.dot {
+    height: 10px;
+    width: 10px;
+    margin: 5px;
+    background-color: #8c5320;
+    border-radius: 50%;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.dot.active {
+    background-color: #333;
+}
+
+/* Container */
+.container {
+    width: 85%;
+    margin: 0 auto;
+    padding: 20px 0;
+  }
+  
+  /* Expert Home Services Section */
+  .expert-services {
+    background-color: #a0522d;
+    padding: 50px 0;
+    color: #fff;
+    text-align: center;
+  }
+  
+  .expert-services h1 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+  }
+  
+  .expert-services p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+  
+  .service-images {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+  }
+  
+  .service-images img {
+    width: 250px;
+    height: 180px;
+    border-radius: 8px;
+    object-fit: cover;
+  }
+  
+  /* Services Section */
+  .services {
+    padding: 50px 20px;
+    background-color: #fff;
+  }
+  
+  .services h2 {
+    text-align: center;
+    font-size: 2em;
+    margin-bottom: 30px;
+    color: #a0522d;
+  }
+  
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  .service-card {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s ease;
+  }
+  
+  .service-card:hover {
+    transform: translateY(-10px);
+  }
+  
+  .service-card img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 0;
+    margin-bottom: 10px;
+  }
+  
+  .service-card h3 {
+    font-size: 1.3em;
+    margin-bottom: 10px;
+    color: #3d3d3d;
+  }
+  
+  .service-card button {
+    background-color: #a0522d;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .service-card button:hover {
+    background-color: #8a3e16;
+  }
+  
+
+
+
+ 
